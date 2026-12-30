@@ -1,2 +1,21 @@
-# Cleaner_Script-
-PowerShell Scrpit which filter Downloads (Default folders) into appliction and installer or torrent files that forgeton there after installed them 
+# Windows Download Bloat Cleaner
+
+A small PowerShell script that cleans leftover `.exe`, `.msi` and `.torrent` files from your Downloads folder.
+
+## Features
+- Detects your Downloads folder automatically
+- Searches subfolders too
+- Lists the files and asks for confirmation before deleting
+
+## Usage
+```powershell
+.\Win_Download_Bloat_Cleaner.ps1
+```
+
+To scan a different folder:
+```powershell
+.\Win_Download_Bloat_Cleaner.ps1 -folder "D:\MyFolder"
+```
+
+## Warning
+Files are **permanently deleted** (not moved to the Recycle Bin), including matching files in subfolders, such as portable apps and games. Review the list before pressing `Y`.
